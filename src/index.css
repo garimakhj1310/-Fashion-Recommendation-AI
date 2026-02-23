@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-luxury-bg: #0A0A0A;
+  --color-luxury-paper: #F5F2ED;
+  --color-luxury-ink: #1A1A1A;
+  --color-luxury-accent: #C5A059; /* Gold accent */
+}
+
+@layer base {
+  body {
+    @apply bg-luxury-paper text-luxury-ink font-sans antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-black/5 shadow-sm;
+}
+
+.luxury-button {
+  @apply px-8 py-3 rounded-full border border-luxury-ink/20 hover:bg-luxury-ink hover:text-luxury-paper transition-all duration-300 uppercase tracking-widest text-[10px] font-semibold;
+}
+
+.vertical-text {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
